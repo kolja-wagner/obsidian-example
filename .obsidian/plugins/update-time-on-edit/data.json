@@ -1,0 +1,20 @@
+{
+  "dateFormat": "yyyy-MM-dd'T'HH:mm",
+  "enableCreateTime": true,
+  "headerUpdated": "updated",
+  "headerCreated": "created",
+  "minMinutesBetweenSaves": 1,
+  "ignoreGlobalFolder": [],
+  "ignoreCreatedFolder": [],
+  "enableExperimentalHash": false,
+  "fileHashMap": {
+    "note/log/2026-W21.md": "37575249f932be35e5c981c3f561d75d32b241300d400d2b2a0d8cc810456e37",
+    "reference/@Senf2020.md": "6544f0ff9100a9b16ab9b6efbdaecd4ebb5e6a378d16eb5e95049493eb5e24f4",
+    "template/note.md": "821e2dd3c82a887c920ad7f74e37d61cf1b6665cbce3daf67fc2c272b9ca59c8",
+    "template/week.md": "6fced180882c078a06548c793ee0d2c5ced1011f1a59b3c9ca3c7ba7948026dd",
+    "reference/@Wissmeier2013.md": "4830d9fd0ee532033783378c8f55daa7ff5dca08f6bacc1dfd97396825eddb7d",
+    "note/atom/cloud radiative effects.md": "86b7593e91b2bff6615866d3c4f4b4d1fede634fb311fe51a6038f95bcf63129",
+    "reference/@Tijhuis2022.md": "100a9d49f5f27c347861b7f20a9d3a30915ff9b9a8f0e357723cad78142c66b5",
+    "Readme.md": "dc97a396a1904a16a3f363fa80defec9f05d4b40d1c3a0c7223bc6c44a926938"
+  }
+}

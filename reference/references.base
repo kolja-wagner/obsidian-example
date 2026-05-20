@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.inFolder("reference")
+    - file.ext == "md"
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - authors
+      - title
+    sort: []
+    columnSize:
+      file.name: 159
+      note.authors: 457
