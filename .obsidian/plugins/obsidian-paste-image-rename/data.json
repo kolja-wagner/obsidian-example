@@ -1,0 +1,10 @@
+{
+  "imageNamePattern": "{{fileName}}_{{DATE:YYYYMMDD}}_",
+  "dupNumberAtStart": false,
+  "dupNumberDelimiter": "_",
+  "dupNumberAlways": false,
+  "autoRename": false,
+  "handleAllAttachments": false,
+  "excludeExtensionPattern": "",
+  "disableRenameNotice": false
+}
